@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion - Université</title>
+    <style>
+        /* Style général du corps de la page */
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f6f9; /* Fond léger pour donner une sensation d'espace */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Conteneur du formulaire de connexion */
+        .container {
+            background-color: #ffffff;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Ombre douce pour créer un effet flottant */
+            width: 100%;
+            max-width: 450px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        /* Titre de la page de connexion */
+        h1 {
+            font-family: 'Georgia', serif;
+            color: #003366;
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        /* Slogan ou sous-titre */
+        p {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        /* Style des labels et des champs de saisie */
+        label {
+            display: block;
+            font-weight: 600;
+            color: #003366;
+            margin-bottom: 8px;
+            text-align: left;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 25px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 1rem;
+            background-color: #f7f7f7;
+            box-sizing: border-box;
+            transition: all 0.3s ease-in-out;
+        }
+
+        /* Effet au focus sur les champs de saisie */
+        input[type="text"]:focus,
+        input[type="password"]:focus {
+            border-color: #003366;
+            background-color: #ffffff;
+            outline: none;
+        }
+
+        /* Style du bouton de soumission */
+        button.btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #003366;
+            color: #ffffff;
+            font-size: 1.1rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        /* Changement de couleur du bouton au survol */
+        button.btn:hover {
+            background-color: #00508b;
+            transform: scale(1.05);
+        }
+
+        /* Ajout d'un effet de zoom au focus et au survol des éléments */
+        input:focus, button.btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* Style pour les liens comme "mot de passe oublié" ou déconnexion */
+        a {
+            color: #003366;
+            text-decoration: none;
+            font-size: 0.9rem;
+            margin-top: 10px;
+            display: inline-block;
+        }
+
+        /* Ajouter un petit effet au survol des liens */
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Bienvenue à l'Université</h1>
+        <p>Connectez-vous à votre compte étudiant/admin pour accéder à votre espace.</p>
+
+        <form action="login.php" method="POST">
+            <label for="username">Nom d'utilisateur :</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Mot de passe :</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit" class="btn">Se connecter</button>
+        </form>
+    </div>
+
+</body>
+</html>
